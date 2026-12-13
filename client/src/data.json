@@ -1,0 +1,206 @@
+{
+ "projects": [
+  {
+   "title": "Academy Notes Management System",
+   "description": "A platform to upload, organise and access academic notes in one place.",
+   "tags": [
+    "React",
+    "Node.js",
+    "MongoDB"
+   ],
+   "image": "/images/project-1.webp",
+   "liveUrl": "",
+   "githubUrl": "",
+   "order": 1
+  },
+  {
+   "title": "Expense Tracker",
+   "description": "Track income and expenses with a clean dashboard, built on the MERN stack.",
+   "tags": [
+    "MERN",
+    "REST API"
+   ],
+   "image": "/images/project-2.webp",
+   "liveUrl": "",
+   "githubUrl": "",
+   "order": 2
+  },
+  {
+   "title": "ExamNotes AI",
+   "description": "AI-powered tool that helps students generate and revise exam notes faster.",
+   "tags": [
+    "React",
+    "AI",
+    "Node.js"
+   ],
+   "image": "/images/project-3.webp",
+   "liveUrl": "",
+   "githubUrl": "",
+   "order": 3
+  },
+  {
+   "title": "ClipFinder AI",
+   "description": "AI-powered tool to find the right clips quickly.",
+   "tags": [
+    "React",
+    "AI",
+    "Node.js"
+   ],
+   "image": "/images/project-4.webp",
+   "liveUrl": "",
+   "githubUrl": "",
+   "order": 4
+  }
+ ],
+ "services": [
+  {
+   "title": "MERN Stack Web Applications",
+   "badge": "POPULAR",
+   "price": "₹15,000",
+   "description": "Complete web apps with React front-end, Node/Express APIs and MongoDB.",
+   "order": 1
+  },
+  {
+   "title": "Responsive Websites",
+   "badge": "",
+   "price": "₹5,000",
+   "description": "Clean, mobile-friendly websites and landing pages.",
+   "order": 2
+  },
+  {
+   "title": "REST API & Backend Development",
+   "badge": "",
+   "price": "₹8,000",
+   "description": "Secure Node.js and Express APIs with database integration.",
+   "order": 3
+  },
+  {
+   "title": "Firebase Integration",
+   "badge": "",
+   "price": "₹4,000",
+   "description": "Authentication, realtime data and hosting with Firebase.",
+   "order": 4
+  }
+ ],
+ "skills": [
+  {
+   "kind": "card",
+   "title": "Frontend Development",
+   "subtitle": "HTML • CSS • JavaScript • React.js",
+   "level": "PROFICIENT",
+   "order": 1
+  },
+  {
+   "kind": "card",
+   "title": "Backend Development",
+   "subtitle": "Node.js • Express.js • REST APIs",
+   "level": "PROFICIENT",
+   "order": 2
+  },
+  {
+   "kind": "card",
+   "title": "Databases",
+   "subtitle": "MongoDB • Firebase",
+   "level": "PROFICIENT",
+   "order": 3
+  },
+  {
+   "kind": "card",
+   "title": "Responsive Web Design",
+   "subtitle": "Mobile-first • Flexbox • Grid",
+   "level": "PROFICIENT",
+   "order": 4
+  },
+  {
+   "kind": "card",
+   "title": "Version Control",
+   "subtitle": "Git • GitHub",
+   "level": "PROFICIENT",
+   "order": 5
+  },
+  {
+   "kind": "card",
+   "title": "Mobile Apps",
+   "subtitle": "Flutter",
+   "level": "LEARNING",
+   "order": 6
+  },
+  {
+   "kind": "stack",
+   "title": "HTML5",
+   "subtitle": "",
+   "level": "",
+   "order": 100
+  },
+  {
+   "kind": "stack",
+   "title": "CSS3",
+   "subtitle": "",
+   "level": "",
+   "order": 101
+  },
+  {
+   "kind": "stack",
+   "title": "JavaScript",
+   "subtitle": "",
+   "level": "",
+   "order": 102
+  },
+  {
+   "kind": "stack",
+   "title": "React.js",
+   "subtitle": "",
+   "level": "",
+   "order": 103
+  },
+  {
+   "kind": "stack",
+   "title": "Node.js",
+   "subtitle": "",
+   "level": "",
+   "order": 104
+  },
+  {
+   "kind": "stack",
+   "title": "Express.js",
+   "subtitle": "",
+   "level": "",
+   "order": 105
+  },
+  {
+   "kind": "stack",
+   "title": "MongoDB",
+   "subtitle": "",
+   "level": "",
+   "order": 106
+  },
+  {
+   "kind": "stack",
+   "title": "Firebase",
+   "subtitle": "",
+   "level": "",
+   "order": 107
+  },
+  {
+   "kind": "stack",
+   "title": "Git & GitHub",
+   "subtitle": "",
+   "level": "",
+   "order": 108
+  },
+  {
+   "kind": "stack",
+   "title": "REST APIs",
+   "subtitle": "",
+   "level": "",
+   "order": 109
+  },
+  {
+   "kind": "stack",
+   "title": "Flutter",
+   "subtitle": "",
+   "level": "",
+   "order": 110
+  }
+ ]
+}
